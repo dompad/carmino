@@ -5,5 +5,12 @@
         "title": "man posing",
         "src": "https://images.pexels.com/photos/7658986/pexels-photo-7658986.jpeg",
         "tags": []
+    },
+    {
+        "format": "photo",
+        "slug": "man-with-dreadlocks-hair",
+        "title": "man with dreadlocks hair",
+        "src": "https://images.pexels.com/photos/7659149/pexels-photo-7659149.jpeg",
+        "tags": []
     }
 ]
