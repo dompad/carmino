@@ -28,5 +28,15 @@
         "slug": "/music",
         "title": "music",
         "visibility": false
+    },
+    {
+        "main": true,
+        "noindex": false,
+        "page": "page.video.html",
+        "pages": false,
+        "popup": true,
+        "slug": "/video",
+        "title": "video",
+        "visibility": false
     }
 ]
