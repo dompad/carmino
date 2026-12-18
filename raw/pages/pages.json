@@ -18,5 +18,15 @@
         "slug": "/photo",
         "title": "Photo",
         "visibility": false
+    },
+    {
+        "main": true,
+        "noindex": false,
+        "page": "page.music.html",
+        "pages": false,
+        "popup": true,
+        "slug": "/music",
+        "title": "music",
+        "visibility": false
     }
 ]
