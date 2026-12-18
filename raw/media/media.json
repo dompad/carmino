@@ -33,5 +33,12 @@
         "title": "man standing beside green wall",
         "src": "https://images.pexels.com/photos/7658950/pexels-photo-7658950.jpeg",
         "tags": []
+    },
+    {
+        "format": "photo",
+        "slug": "man-standing-in-front-of-blue-screen",
+        "title": "man standing in front of blue screen",
+        "src": "https://images.pexels.com/photos/7658901/pexels-photo-7658901.jpeg",
+        "tags": []
     }
 ]
