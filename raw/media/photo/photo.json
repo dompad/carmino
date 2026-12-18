@@ -12,5 +12,12 @@
         "title": "man with dreadlocks hair",
         "src": "https://images.pexels.com/photos/7659149/pexels-photo-7659149.jpeg",
         "tags": []
+    },
+    {
+        "format": "photo",
+        "slug": "man-holding-his-neck",
+        "title": "man holding his neck",
+        "src": "https://images.pexels.com/photos/7658744/pexels-photo-7658744.jpeg",
+        "tags": []
     }
 ]
