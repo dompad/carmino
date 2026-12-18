@@ -19,5 +19,12 @@
         "title": "man holding his neck",
         "src": "https://images.pexels.com/photos/7658744/pexels-photo-7658744.jpeg",
         "tags": []
+    },
+    {
+        "format": "photo",
+        "slug": "man-standing",
+        "title": "man standing",
+        "src": "https://images.pexels.com/photos/7658747/pexels-photo-7658747.jpeg",
+        "tags": []
     }
 ]
